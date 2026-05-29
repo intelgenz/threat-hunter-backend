@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+pymongo
+ddgs>=6.0.0
+openai>=1.0
+python-dotenv
+openpyxl
